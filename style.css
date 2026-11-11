@@ -1,29 +1,82 @@
+/* Global Resets & Typography */
 html, body {
   margin: 0;
   padding: 0;
-  min-height: 100vh; /* Ensures full screen height */
+  min-height: 100vh;
+  font-family: 'Roboto Mono', Arial, sans-serif;
 }
 
 body {
   background-image: url('mount.jpg');
-  background-size: cover;       /* Scales image to cover entire screen */
-  background-position: center;   /* Centers the background image */
-  background-repeat: no-repeat; /* Prevents the image from tiling */
-  background-attachment: fixed; /* Keeps background fixed when scrolling */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #1d1b1b;
+  padding: 25px;
 }
 
-html, body {
-  margin: 0;
-  min-height: 100vh;
+header {
+  background-color: rgba(237, 230, 230, 0.8);
+  padding: 1rem;
+  text-align: center;
 }
 
-body {
-  background: linear-gradient(135deg, #c7c9cf, #534f53);
-}
-
-ul {
+/* Navigation */
+nav ul {
   list-style-type: none;
   margin: 0;
-  padding: 0;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.5);
 }
 
+nav ul li {
+  display: inline;
+  margin-right: 15px;
+}
+
+nav ul li a {
+  color: #1d1b1b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Box Styling */
+#withPadding {
+  border: 5px solid rgb(248, 241, 241);
+  width: 300px;
+  padding: 10px;
+  height: 400px; /* Added 'px' for valid CSS */
+  background-color: rgba(255, 255, 255, 0.8);
+  box-sizing: border-box;
+}
+
+#withoutPadding {
+  border: 5px solid rgb(239, 233, 233);
+  width: 300px;
+}
+
+/* Image Styling */
+#mode {
+  width: 50%;
+  height: auto;
+}
+
+/* Dark and Light Modes */
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+
+.light-mode {
+  background-color: white;
+  color: black;
+}
+
+main {
+  padding: 20px;
+}

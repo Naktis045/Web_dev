@@ -9,46 +9,46 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 
-    <title>Full Page Background</title>
-    <style>
-      html, body {
-        margin: 0;
-        padding: 0;
-        min-height: 100vh;
-        font-family: Arial, sans-serif;
-      }
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
 
-      body {
-        background-image: url('mount.jpg');
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-attachment: fixed;
-        color: #1d1b1b;
-      }
-
-      header {
-        background-color: rgba(121, 116, 116, 0.6); /* Semi-transparent background for readability */
-        padding: 1rem;
-        text-align: center;
-      }
-    </style>
+    <title>Home page</title>
   </head>
   <body>
     <header>
       <h1>Welcome</h1>
     </header>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About Us</a></li>
-    </ul>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
 
     <main>
-      <!-- Paragraph with background image placed inside <body> -->
-      <p class="bg-paragraph">
-        This paragraph now has a visible background image!
-      </p>
-      <script src="main.js"></script>
+      <article><h2>Mountain trip</h2></article>
+      <section>
+        <h3>Read the article</h3>
+        <p id="withPadding">
+          Mountains are majesty made solid, drawing hikers toward skyward horizons and crisp, untamed air. 
+          Stepping onto a forest trail and ascending beyond the tree line offers a raw escape from daily noise. 
+          Hiking is both a mental reset and a physical challenge; every steep climb tests your stamina, 
+          while every summit view repays the effort tenfold.<br><br>
+          Beyond the panoramic vistas, mountain hiking teaches self-reliance and deep respect for nature.
+        </p>
+      </section>
+
+      <section>
+        <h3>Tech Stack</h3>
+        <ul>
+          <li>HTML for structure</li>
+          <li>CSS for styling</li>
+          <li>JavaScript for interactivity</li>
+        </ul>
+      </section>
     </main>
+
+    <script src="main.js"></script>
   </body>
 </html>
