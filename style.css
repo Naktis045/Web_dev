@@ -110,40 +110,35 @@ main {
   }
 }
 
-
-#darkmode{
-  background-color: RGBA(200, 50, 50, 0.6);
+/* Combined shared styles to keep your code clean and DRY */
+#darkmode, 
+#lightmode {
+  background-color: rgba(200, 50, 50, 0.6);
   width: 200px;
   height: 150px;
   font-size: 40px;
-  color: white;  
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  /* Animates both background-color and transform smoothly in and out */
+  transition: transform 0.3s ease, background-color 2s ease; 
 }
 
-#darkmode:hover{
-  background-color: RGBA(100, 150, 100, 0.6);
-  transition: 2s;
-}
-
-#lightmode{
-  background-color: RGBA(200, 50, 50, 0.6);
-  width: 200px;
-  height: 150px;
-  font-size: 40px;
-  color: white;  
-}
-
-#lightmode:hover{
-  background-color: RGBA(100, 150, 100, 0.6);
-  transition: 2s;
+#darkmode:hover, 
+#lightmode:hover {
+  background-color: rgba(100, 150, 100, 0.6);
+  /* Zooms the button in by 10% without breaking your flexbox layout */
+  transform: scale(1.1); 
 }
 
 .button-group {
-  display: flex;           /* Places buttons side-by-side */
-  gap: 12px;               /* Adds clean spacing between buttons */
-  justify-content: center; /* Horizontal alignment (flex-start, center, flex-end, space-between) */
-  align-items: center;     /* Vertical alignment */
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
   flex-wrap: wrap;  
-  border: 2px solid #ccc;  /* Sets thickness, style, and color of the boundary */
-  padding: 16px;           /* Adds space between the border and the buttons */
-  border-radius: 8px;        /* Allows buttons to wrap onto a new line on smaller screens */
+  border: 2px solid #ccc;
+  padding: 16px;
+  border-radius: 8px;
 }
