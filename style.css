@@ -80,3 +80,70 @@ nav ul li a:hover {
 main {
   padding: 20px;
 }
+
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+  body{
+    background-color: rgb(239, 243, 239);
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+  body{
+    background-color: rgb(210, 210, 201);
+  }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+  body{
+    background-color: rgb(105, 100, 101);
+  }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  body{
+    background-color: rgb(79, 77, 77);
+  }
+}
+
+
+#darkmode{
+  background-color: RGBA(200, 50, 50, 0.6);
+  width: 200px;
+  height: 150px;
+  font-size: 40px;
+  color: white;  
+}
+
+#darkmode:hover{
+  background-color: RGBA(100, 150, 100, 0.6);
+  transition: 2s;
+}
+
+#lightmode{
+  background-color: RGBA(200, 50, 50, 0.6);
+  width: 200px;
+  height: 150px;
+  font-size: 40px;
+  color: white;  
+}
+
+#lightmode:hover{
+  background-color: RGBA(100, 150, 100, 0.6);
+  transition: 2s;
+}
+
+.button-group {
+  display: flex;           /* Places buttons side-by-side */
+  gap: 12px;               /* Adds clean spacing between buttons */
+  justify-content: center; /* Horizontal alignment (flex-start, center, flex-end, space-between) */
+  align-items: center;     /* Vertical alignment */
+  flex-wrap: wrap;  
+  border: 2px solid #ccc;  /* Sets thickness, style, and color of the boundary */
+  padding: 16px;           /* Adds space between the border and the buttons */
+  border-radius: 8px;        /* Allows buttons to wrap onto a new line on smaller screens */
+}
