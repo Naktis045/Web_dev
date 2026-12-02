@@ -14,7 +14,7 @@
 
     <title>Home page</title>
   </head>
-  <body>
+  <body class="light-mode">
     <header>
       <h1>Welcome</h1>
     </header>
@@ -23,10 +23,20 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
 
     <main>
+      <!-- Appearance Section -->
+      <section>
+        <h3 id="DarkModetext">Dark Mode is OFF</h3>
+        <div class="button-group">
+          <button id="darkmode">Dark Mode</button>
+          <button id="lightmode">Light Mode</button>
+        </div> 
+      </section>
+
       <article><h2>Mountain trip</h2></article>
       <section>
         <h3>Read the article</h3>
@@ -37,6 +47,25 @@
           while every summit view repays the effort tenfold.<br><br>
           Beyond the panoramic vistas, mountain hiking teaches self-reliance and deep respect for nature.
         </p>
+      </section>
+
+      <!-- Photo Upload Section -->
+      <section>
+        <h3>Upload Trail Photo</h3>
+        <form id="photo-upload-form">
+          <input type="file" id="photo-input" accept="image/*" required />
+          <span id="file-name">No file selected</span>
+          <br><br>
+          <input type="text" id="photo-caption" placeholder="Write a caption..." required />
+          <br><br>
+          <button type="submit" class="action-btn">Upload Photo</button>
+        </form>
+      </section>
+
+      <!-- Photo Gallery & Comments Section -->
+      <section>
+        <h3>Trail Gallery</h3>
+        <div id="photo-gallery"></div>
       </section>
 
       <section>
